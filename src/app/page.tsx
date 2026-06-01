@@ -48,7 +48,7 @@ export default function LandingPage() {
         {
           name: "Contato",          id: "#contact"},
       ]}
-      brandName="TimeFitness"
+      brandName="Academia TimeFitness"
       button={{
         text: "Agendar Aula Experimental",        href: "#contact"}}
       animateOnLoad={true}
@@ -57,7 +57,7 @@ export default function LandingPage() {
 
   <div id="hero" data-section="hero">
       <HeroCarouselLogo
-      logoText="TimeFitness"
+      logoText="Academia TimeFitness"
       description="Treinos personalizados, equipamentos modernos e acompanhamento profissional para você alcançar seus objetivos."
       buttons={[
         {
@@ -370,7 +370,7 @@ export default function LandingPage() {
           ],
         },
       ]}
-      logoText="TimeFitness"
+      logoText="Academia TimeFitness"
     />
   </div>
       </ReactLenis>
