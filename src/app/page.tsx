@@ -89,27 +89,27 @@ export default function LandingPage() {
       ]}
       slides={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/group-women-working-out-together-gym_23-2148430227.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/group-women-working-out-together-gym_23-2148430227.jpg?_wi=1",
           imageAlt: "Pessoas treinando intensamente na academia moderna",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/side-view-woman-helping-man-gym_23-2149740152.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/side-view-woman-helping-man-gym_23-2149740152.jpg?_wi=1",
           imageAlt: "Personal trainer ajudando cliente em treino",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-woman-working-out_23-2148801853.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-woman-working-out_23-2148801853.jpg?_wi=1",
           imageAlt: "Grupo fazendo exercícios funcionais em academia",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/training-items-athletics_23-2151077752.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/training-items-athletics_23-2151077752.jpg?_wi=1",
           imageAlt: "Vista ampla de equipamentos modernos da academia",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/morning-set-pullups-exercise-park_23-2148284770.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/morning-set-pullups-exercise-park_23-2148284770.jpg?_wi=1",
           imageAlt: "Mulher correndo na esteira com foco",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/interior-view-gym_1048-9960.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/interior-view-gym_1048-9960.jpg?_wi=1",
           imageAlt: "Casal treinando junto com sorrisos",
         },
       ]}
@@ -156,7 +156,7 @@ export default function LandingPage() {
             },
           ],
           reverse: false,
-          imageSrc: "http://img.b2bpic.net/free-photo/group-women-working-out-together-gym_23-2148430227.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/group-women-working-out-together-gym_23-2148430227.jpg?_wi=2",
           imageAlt: "personal trainer assisting client",
         },
         {
@@ -173,7 +173,7 @@ export default function LandingPage() {
             },
           ],
           reverse: true,
-          imageSrc: "http://img.b2bpic.net/free-photo/side-view-woman-helping-man-gym_23-2149740152.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/side-view-woman-helping-man-gym_23-2149740152.jpg?_wi=2",
           imageAlt: "personal trainer assisting client",
         },
         {
@@ -190,7 +190,7 @@ export default function LandingPage() {
             },
           ],
           reverse: false,
-          imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-woman-working-out_23-2148801853.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-woman-working-out_23-2148801853.jpg?_wi=2",
           imageAlt: "personal trainer assisting client",
         },
         {
@@ -207,7 +207,7 @@ export default function LandingPage() {
             },
           ],
           reverse: true,
-          imageSrc: "http://img.b2bpic.net/free-photo/training-items-athletics_23-2151077752.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/training-items-athletics_23-2151077752.jpg?_wi=2",
           imageAlt: "personal trainer assisting client",
         },
         {
@@ -224,7 +224,7 @@ export default function LandingPage() {
             },
           ],
           reverse: false,
-          imageSrc: "http://img.b2bpic.net/free-photo/morning-set-pullups-exercise-park_23-2148284770.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/morning-set-pullups-exercise-park_23-2148284770.jpg?_wi=2",
           imageAlt: "personal trainer assisting client",
         },
         {
@@ -241,7 +241,7 @@ export default function LandingPage() {
             },
           ],
           reverse: true,
-          imageSrc: "http://img.b2bpic.net/free-photo/interior-view-gym_1048-9960.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/interior-view-gym_1048-9960.jpg?_wi=2",
           imageAlt: "personal trainer assisting client",
         },
         {
@@ -275,7 +275,7 @@ export default function LandingPage() {
             },
           ],
           reverse: true,
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-blonde-woman-working-out-gym-training-lifting-weights_657883-640.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-blonde-woman-working-out-gym-training-lifting-weights_657883-640.jpg?_wi=1",
           imageAlt: "personal trainer assisting client",
         },
       ]}
@@ -294,7 +294,7 @@ export default function LandingPage() {
           id: "musculacao",
           name: "Musculação",
           price: "Confira planos",
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-blonde-woman-working-out-gym-training-lifting-weights_657883-640.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-blonde-woman-working-out-gym-training-lifting-weights_657883-640.jpg?_wi=2",
           imageAlt: "Homem musculoso levantando pesos",
         },
         {
